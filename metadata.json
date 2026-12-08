@@ -1,0 +1,6 @@
+{
+  "name": "BioLab Interactive",
+  "description": "Interactive virtual laboratory for molecular biology, biochemistry, and genetics. From Theory to Experimentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
